@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naveenkumar R - Embedded Firmware Engineer</title>
+  <style>
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #004aad;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+
+    nav {
+      background: #03396c;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: #011f4b;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+    }
+
+    section h2 {
+      color: #004aad;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #004aad;
+      padding-bottom: 8px;
+    }
+
+    .contact-info,
+    .social-links {
+      margin-bottom: 15px;
+    }
+
+    .contact-info p,
+    .social-links a {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 5px;
+      display: inline-block;
+    }
+
+    .social-links a {
+      margin-right: 15px;
+      color: #004aad;
+      font-weight: 600;
+    }
+
+    ul {
+      list-style: inside disc;
+      margin-left: 10px;
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    .project ul {
+      margin-top: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background: #004aad;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Naveenkumar R</h1>
+    <p>Embedded Firmware Engineer | Embedded C | ARM | CAN/I2C/UART/SPI Protocols</p>
+  </header>
+
+  <nav>
+    <a href="#about" class="active">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills & Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Driven and detail-oriented Embedded Firmware Engineer with expertise in Embedded C, C++, and data structures. Skilled
+        in communication protocols such as CAN, I2C, UART, and SPI. Experienced in Keil uVision and Linux OS programming.
+        Passionate about continuous learning and delivering efficient, high-quality firmware solutions.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Dual Axis Solar Tracking System</h3>
+        <ul>
+          <li><strong>Problem:</strong> Horizontal axis solar panels are inefficient in urban areas due to space constraints.</li>
+          <li><strong>Solution:</strong> Installed vertical axis solar panels on rooftops to maximize space utilization and efficiency.</li>
+          <li><strong>Implementation:</strong> Developed a prototype with vertical and horizontal axis solar panels mounted on college rooftops.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Real-Time Weather Monitoring System Using GSM</h3>
+        <ul>
+          <li><strong>Problem:</strong> Traditional weather systems require manual data collection or internet, impractical for remote areas.</li>
+          <li><strong>Solution:</strong> Created a low-cost system that transmits temperature, humidity, and pressure data via SMS using GSM.</li>
+          <li><strong>Implementation:</strong> Used ARM 7 LPC2129 Microcontroller with SIM800A GSM module; data displayed on LCD screen.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Vehicle Dashboard Using CAN Protocol</h3>
+        <ul>
+          <li><strong>Problem:</strong> Vehicles have many sensors; efficient communication is needed for real-time data management.</li>
+          <li><strong>Solution:</strong> Developed a dashboard system using CAN protocol for reliable sensor data communication.</li>
+          <li><strong>Implementation:</strong> ARM 7 Microcontroller sent sensor data via CAN bus; displayed on an LCD screen.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Engineering in Electrical and Electronics</strong><br />
+         Dr. Mahalingam College of Engineering and Technology, Pollachi, Tamil Nadu<br />
+         2019 - 2023 | GPA: 8.4/10
+      </p>
+
+      <p><strong>Higher Secondary (Bio Maths)</strong><br />
+         Akshaya Academy Matric HR. Sec School, Palani, Tamil Nadu<br />
+         2018 - 2019 | 70.8%
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills & Certifications</h2>
+      <ul>
+        <li><strong>Languages:</strong> C, Embedded C, C++</li>
+        <li><strong>Tools:</strong> KEIL IDE, Flash Magic, GDB Debugger</li>
+        <li><strong>Protocols:</strong> UART, I2C, SPI, CAN</li>
+        <li><strong>OS Programming:</strong> Linux</li>
+        <li><strong>Network Programming:</strong> TCP/IP Socket Programming</li>
+      </ul>
+
+      <p><strong>Certification:</strong> Advanced Course in Embedded Systems (Vector India Institute, Apr 2025)</p>
+      <p>7-month hands-on training covering RTOS, TCP/IP, communication protocols, and real-time project development.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Information</h2>
+      <div class="contact-info">
+        <p>Email: rnaveenkumar2306@gmail.com</p>
+        <p>Phone: +91 79047 73795</p>
+        <p>Location: Palani, Tamil Nadu, India</p>
+      </div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/naveenkumar-r-925118233" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/19BEE009" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.hackerrank.com/profile/rnaveenkumar2306" target="_blank" rel="noopener noreferrer">HackerRank</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Naveenkumar R. All rights reserved.
+  </footer>
+
+  <script>
+    // Smooth scrolling and active nav link highlighting
+    const navLinks = document.querySelectorAll("nav a");
+
+    navLinks.forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        navLinks.forEach(l => l.classList.remove("active"));
+        link.classList.add("active");
+        const targetId = link.getAttribute("href").slice(1);
+        const targetElement = document.getElementById(targetId);
+        window.scrollTo({
+          top: targetElement.offsetTop - 70,
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Highlight nav on scroll
+    window.addEventListener("scroll", () => {
+      let fromTop = window.scrollY + 80;
+
+      navLinks.forEach(link => {
+        const section = document.querySelector(link.hash);
+        if (
+          section.offsetTop <= fromTop &&
+          section.offsetTop + section.offsetHeight > fromTop
+        ) {
+          navLinks.forEach(l => l.classList.remove("active"));
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
